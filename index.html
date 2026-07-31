@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <h1>Javascript object properties</h1>
+    <h2>Property access using dots</h2>
+    <p id="demo"></p>
+    <script>
+        const person={
+            firstName:"John",
+            lastName:"Doe",
+            age:50,
+        };
+        document.getElementById("demo").innerHTML=person.firstName+"is"+person.age;
+    </script> -->
+
+
+    <!-- <h1>Javascript object properties</h1>
+    <h2>Property access using brackets[]</h2>
+    <p id="demo"></p>
+    <script>
+        const person={
+            firstName:"John",
+            lastName:"Doe",
+            age:50,
+        };
+        document.getElementById("demo").innerHTML=person["firstName"]+"is"+person["age"];
+    </script> -->
+
+
+    <!-- <h1>Javascript object properties</h1>
+    <h2>Property access using brackets[]</h2>
+    <p id="demo"></p>
+    <script>
+        const person={
+            firstName:"John",
+            lastName:"Doe",
+            age:50,
+        };
+        let n1="firstName";
+        let n2="lastName";
+        let name=person[n1] + " " + person[n2];
+        document.getElementById("demo").innerHTML=name;
+    </script> -->
+
+
+    <!-- <h1>Javascript object properties</h1>
+    <h2>Property access using brackets[]</h2>
+    <p id="demo"></p>
+    <script>
+        const person={
+            firstName:"John",
+            lastName:"Doe",
+            age:50
+        };
+        person.age=10;
+        document.getElementById("demo").innerHTML=person.firstName+"is"+person.age;
+    </script> -->
+
+
+    <!-- <h1>Javascript object properties</h1>
+    <h2>Property access using brackets[]</h2>
+    <p id="demo"></p>
+    <script>
+        const person={
+            firstName:"John",
+            lastName:"Doe",
+            age:50,
+        };
+        person.nationality="English";
+        document.getElementById("demo").innerHTML=person.firstName+"is"+person.nationality;
+    </script> -->
+
+
+    <!-- <h1>Javascript object properties</h1>
+    <h2>deleting and Property</h2>
+    <p id="demo"></p>
+    <script>
+        const person={
+            firstName:"John",
+            lastName:"doe",
+            age:50,
+        };
+        delete person.age;
+        document.getElementById("demo").innerHTML=person.firstName+"is"+person.age;
+    </script> -->
+
+
+    <!-- <h1>Javascript object properties</h1>
+    <h2>deleting and property</h2>
+    <p id="demo"></p>
+    <script>
+        const person={
+            firstName:"John",
+            lastName:"Doe",
+            age:50,
+        };
+        delete person["age"];
+        document.getElementById("demo").innerHTML=person.firstName + " is " + person.age;
+    </script> -->
+
+
+    <!-- <h1>Javascript object properties</h1>
+    <h2>property access using brackets[]</h2>
+    <p id="demo"></p>
+    <script>
+        const person={
+            firstName:"John",
+            lastName:"doe",
+            age:50,
+        };
+        let result=("firstName" in person);
+        document.getElementById("demo").innerHTML=result;
+    </script> -->
+
+
+    <!-- <h1>    Javascript object</h1>
+    <h2>accessing nested objects </h2>
+    <p id="demo"></p>
+    <script>
+        //create nested object
+        const myObj={
+            name:"John",
+            age:30,
+            myCar:{
+                car1:"ford",
+                car2:"BMW",
+                car3:"fiat",
+            }           
+        }
+        document.getElementById("demo").innerHTML=myObj.myCar.car2;
+</script> -->
+
+
+    <!-- <h1>Javascript objects</h1>
+    <h2>accessing nested objects</h2>
+    <p id="demo"></p>
+    <script>
+        //create nested objects
+        const myObj={
+            name:"John",
+            age:30,
+            myCar:{
+                car1:"ford",
+                car2:"bmw",
+                car:"fiat",
+            }
+        }
+        document.getElementById("demo").innerHTML=myObj.myCar["car2"];
+    </script> -->
+
+
+    <!-- <h1>Javascript objects</h1>
+    <h2>accessing nested objects</h2>
+    <p id="demo"></p>
+    <script>
+        //create nested objects
+        const myObj={
+            name:"John",
+            age:30,
+            myCar:{
+                car:"ford",
+                car2:"bmw",
+                car3:"fiat",
+            }
+        }
+        document.getElementById("demo").innerHTML=myObj["myCar"]["car2"];
+    </script> -->
+
+
+    <h1>Javascript objects</h1>
+    <h2>accessing nested objects</h2>
+    <p id="demo"></p>
+    <script>
+        //create nested objects
+        const myObj={
+            name:"John",
+            age:30,
+            myCars:{
+                car1:"ford",
+                car2:"bmw",
+                car3:"fiat",
+            }
+        }
+        let p1="myCars";
+        let p2="car2";
+        document.getElementById("demo").innerHTML=myObj[p1][p2];
+    </script>
+</body>
+</html>
